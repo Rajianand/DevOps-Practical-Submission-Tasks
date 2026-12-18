@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-html
+data:
+  index.html: |
+    <html>
+      <head>
+        <title>DevOps Practical Submission Tasks</title>
+      </head>
+      <body>
+        <h1>Created the ConfigMap contain html and mounted html in to ngnix container ,add the HTTP readiness probe and verify it through port-forwarding</h1>
+        <p>Thank you</p>
+      </body>
+    </html>
